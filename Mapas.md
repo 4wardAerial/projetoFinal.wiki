@@ -1,7 +1,37 @@
-# Mapas prontos
-O jogo conta com 10 mapas pré-prontos que serão usados em sequência no jogo, feitos artesanalmente para garantir uma curva de dificuldade justa. 
+# Leitura de arquivos
+Os mapas usados no jogo são feitos em arquivos de texto (.txt). Esses são abertos por uma classe tratadora específica (`TratadorMapa`), que primeiro checa a viabilidade do mapa (não permite mapas maiores que certo tamanho, ou com símbolos não esperados ou que não seguem certas regras descritas mais a frente) e depois o transforma numa matriz de `String`, para que possa ser usada pelo resto do sistema.<br>
 
-# Mapas customizados
-## Nomenclatura
+## Mapas prontos
+O jogo conta com 10 mapas pré-prontos que são usados em sequência, feitos artesanalmente para garantir uma curva de dificuldade justa. Eles podem ser vistos a seguir:<br>
+- Mapa 0: o original do jogo Pac-Man
 
-## Símbolos permitidos
+- Mapa 1: 
+
+- Mapa 2: 
+
+- Mapa 3: 
+
+- Mapa 4: 
+
+[...] 
+
+## Mapas customizados
+Caso o usuário queira customizar sua experiência Pac-Man, é possível criar mapas personalizados ou alterar os já existentes a partir de arquivos de texto. No entanto, esses devem seguir algumas regras, pois, caso contrário, o sistema tratará o mapa como corrompido e usará o mapa genérico (Mapa 0) no lugar.<br>
+
+### Caracteres:
+Abaixo há uma tabela dos caracteres permitidos no arquivo e seus significados para o jogo<br>
+
+|  Simbolo |    Significado    |                               Requerimento                               |
+|:--------:|:-----------------:|:------------------------------------------------------------------------:|
+|     P    |      Pac-Man      |                            deve haver exatamente 1                       |
+|     #    |       parede      |                                     -                                    |
+|     .    |      pastilha     |                                     -                                    |
+|     o    |       fruta       |                                     -                                    |
+|          |       vazio       |                                     -                                    |
+|     <    |       túnel       | deve ter um correspondente no lado oposto<br>deve ser posto nas laterais |
+|     V    | Fantasma Vermelho |                                     -                                    |
+|     R    |   Fantasma Rosa   |                                     -                                    |
+|     G    |   Fantasma Verde  |                                     -                                    |
+
+### Nomenclatura
+O arquivo de texto deve ser nomeado seguindo o modelo: `mapaX.txt`, com `X` sendo um número que mantenha a ordem crescente dos outros mapas. Caso não seja, o Tratador irá ignorá-lo e usar o mapa genérico no lugar.
