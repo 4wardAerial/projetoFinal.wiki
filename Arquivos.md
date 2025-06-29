@@ -28,7 +28,7 @@ Abaixo há uma tabela dos caracteres permitidos no arquivo e seus significados p
 |     #    |       parede      |                                     -                                    |
 |     .    |      pastilha     |                                     -                                    |
 |     O    |       fruta       |                                     -                                    |
-|          |       vazio       |                                     -                                    |
+| ' ' ou _ |       vazio       |                                     -                                    |
 |     <    |       túnel       | deve ter um correspondente no lado oposto<br>deve ser posto nas laterais |
 |     V    | Fantasma Vermelho |                                     -                                    |
 |     R    |   Fantasma Rosa   |                                     -                                    |
