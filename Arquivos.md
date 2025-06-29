@@ -27,7 +27,7 @@ Abaixo há uma tabela dos caracteres permitidos no arquivo e seus significados p
 |     P    |      Pac-Man      |                            deve haver exatamente 1                       |
 |     #    |       parede      |                                     -                                    |
 |     .    |      pastilha     |                                     -                                    |
-|     o    |       fruta       |                                     -                                    |
+|     O    |       fruta       |                                     -                                    |
 |          |       vazio       |                                     -                                    |
 |     <    |       túnel       | deve ter um correspondente no lado oposto<br>deve ser posto nas laterais |
 |     V    | Fantasma Vermelho |                                     -                                    |
