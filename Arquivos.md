@@ -1,4 +1,4 @@
-# Leitura de arquivos
+# Leitura de mapas
 Os mapas usados no jogo são feitos em arquivos de texto (.txt). Esses são abertos por uma classe tratadora específica (`TratadorMapa`), que primeiro checa a viabilidade do mapa (não permite mapas maiores que certo tamanho, ou com símbolos não esperados ou que não seguem certas regras descritas mais a frente) e depois o transforma numa matriz de `String`, para que possa ser usada pelo resto do sistema.<br>
 
 ## Mapas prontos
@@ -35,3 +35,7 @@ Abaixo há uma tabela dos caracteres permitidos no arquivo e seus significados p
 
 ### Nomenclatura
 O arquivo de texto deve ser nomeado seguindo o modelo: `mapaX.txt`, com `X` sendo um número que mantenha a ordem crescente dos outros mapas. Caso não seja, o Tratador irá ignorá-lo e usar o mapa genérico no lugar.
+
+# Arquivos de salvamento
+
+[...]
