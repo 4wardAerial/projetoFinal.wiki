@@ -15,4 +15,8 @@ São os personagens que tentam atacar o Pac-Man, dificultando a coleta das pasti
 - Rosa: um pouco tímido, segue o Pac-Man mas tenta manter uma distância
 - Verde: o mais perdido, dá voltas no mapa indo de canto à canto
 
-Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles também se tornam vulneráveis ao comer uma fruta, e, ao serem comidos, voltam para sua posição inicial, dando mais tempo para você comer suas pastilhas. 
+Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles também se tornam vulneráveis ao comer uma fruta, e, ao serem comidos, voltam para sua posição inicial, dando mais tempo para você comer suas pastilhas.<br>
+
+# O código
+
+[...]
