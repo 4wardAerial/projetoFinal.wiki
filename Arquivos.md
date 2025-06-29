@@ -36,6 +36,12 @@ Abaixo há uma tabela dos caracteres permitidos no arquivo e seus significados p
 ### Nomenclatura
 O arquivo de texto deve ser nomeado seguindo o modelo: `mapaX.txt`, com `X` sendo um número que mantenha a ordem crescente dos outros mapas. Caso não seja, o Tratador irá ignorá-lo e usar o mapa genérico no lugar.
 
-# Arquivos de salvamento
+### Diretório
+Os mapas devem ser armazenados na pasta `src/PacMan/resources/mapas`
 
-[...]
+# Arquivo de salvamento
+O jogo também conta com a opção de salvar seu progresso durante a partida! Se por algum motivo o usuário queira sair do jogo (embora não haja motivo para isso), é possível pausar usando a tecla `ESC` e salvar seu progresso. Depois de um jogo salvo, é possível retornar ao mesmo pela opção `Carregar Save` no menu principal, que retorna tudo exatamente ao estado em que foi deixado.<br>
+
+
+### Diretório
+O arquivo de salvamento é armazenado na pasta `src/PacMan/resources/saves`
