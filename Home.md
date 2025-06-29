@@ -18,5 +18,5 @@ São os personagens que tentam atacar o Pac-Man, dificultando a coleta das pasti
 Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles também se tornam vulneráveis ao comer uma fruta, e, ao serem comidos, voltam para sua posição inicial, dando mais tempo para você comer suas pastilhas.<br>
 
 # O código
-
+As duas classes principais do código são
 [...]
