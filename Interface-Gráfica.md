@@ -20,4 +20,10 @@ Dentro do jogo é possível pausar com a tecla `ESC`, o que interrompe o jogo e 
 A interface gŕafica exibida para o usuário do jogo também foi construída usando o `Swing`, e o usuário pode interagir com ela por meio da movimentação do Pac-Man.<br>
 
 ## UI
-Informações úteis como pontuação, vidas, mapa atual e um "Ouch!" quando se leva dano podem ser vistas 
+Informações úteis como pontuação, vidas, mapa atual e um "Ouch!" quando se leva dano podem ser vistas nas bordas do jogo. O canto superior esquerdo mostra a pontuação, e inclusive acusa quando se fez o suficiente pra uma vida extra! O canto superior direito mostra o mapa atual em que se está jogando, mas também pode mudar para acusar quando o usuário colide com um Fantasma ou quando comeu uma Super Fruta.<br>
+
+No canto inferior direito o usuário pode checar bolinhas amarelas, que representam as vidas do Pac-Man. Caso ganhe mais vidas durante o jogo, mais mini Pac-Mans vão aparecer. Que fofo!<br>
+
+## Sprites
+Os sprites renderizados para visualização (e outros também usados no projeto) foram todos feitos a mão no software *Aseprite*. Eles são inicialmente postos na posição dada pelo arquivo de mapa carregado
+
