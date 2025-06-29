@@ -18,7 +18,7 @@ O jogo conta com 10 mapas pré-prontos que são usados em sequência, feitos art
 ## Mapas customizados
 Caso o usuário queira customizar sua experiência Pac-Man, é possível criar mapas personalizados ou alterar os já existentes a partir de arquivos de texto. No entanto, esses devem seguir algumas regras, pois, caso contrário, o sistema tratará o mapa como corrompido e usará o mapa genérico (Mapa 0) no lugar.<br>
 
-### Caracteres:
+### Caracteres
 Abaixo há uma tabela dos caracteres permitidos no arquivo e seus significados para o jogo<br>
 
 |  Simbolo |    Significado    |                               Requerimento                               |
