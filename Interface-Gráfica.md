@@ -7,3 +7,5 @@ Antes de se aventurar no jogo do Pac-Man, o usuário tem acesso a um menu feito 
 - Sair: opção que não deve ser clicada porque faz o programa se encerrar (blasfêmia)
 
 # UI
+
+[...]
