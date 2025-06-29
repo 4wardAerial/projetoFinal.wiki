@@ -19,4 +19,11 @@ Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles 
 
 # O código
 As duas classes principais do código são
+
+## Fantasma
+Classe abstrata que herda de Entidade, usada para instanciar tipos específicos de fantasmas no jogo, ao variar a maneira em que se movem. Contém o algoritmo de busca por um caminho, métodos abstratos que são usados enquanto os fantasmas estiverem se movendo, e implementação do mecanismo de fuga.  
+- Classe FantasmaRosa: Tipo de Fantasma que busca estar próximo ao pac-man, mas mantendo uma distância. Ela é responsável por “cercar” o pac-man durante o modo de perseguição.  
+- Classe FantasmaVermelho: O fantasma clássico do jogo, e o mais assertivo. Busca a posição exata do pacman enquanto estiver no modo perseguição.  
+- Classe FantasmaVerde: O Fantasma menos agressivo, mas nem por isso inofensivo. Durante o modo de perseguição alterna entre os cantos do mapa.  
+
 [...]
