@@ -4,10 +4,13 @@ Os menus são um meio do usuário interagir com o sistema, podendo selecionar op
 ## O menu inicial
 Antes de se aventurar no jogo do Pac-Man, o usuário tem acesso a um menu com 4 opções:<br>
 
-- Novo Jogo: começa o jogo do zero, a partir do mapa inicial 
-- Continuar: retorna ao jogo que foi salvo anteriormente, restaurando o progresso
-- Opções: submenu para controlar o volume da música
-- Sair: opção que não deve ser clicada porque faz o programa se encerrar (blasfêmia)
+- Novo Jogo: começa o jogo do zero, a partir do mapa inicial<br>
+- Continuar: retorna ao jogo que foi salvo anteriormente, restaurando o progresso<br>
+- Opções: submenu para controlar o volume da música<br>
+- Sair: opção que não deve ser clicada porque faz o programa se encerrar (blasfêmia)<br>
+
+<img src="https://github.com/lucasUnicamp/projetoFinal/blob/main/src/misc/menu.png" width="500" height="350"><br>
+<sup>*Menu inicial do jogo*</sup>
 
 ## O menu de pausa
 Dentro do jogo é possível pausar com a tecla `ESC`, o que interrompe o jogo e dá ao usuário 3 opções:<br>
