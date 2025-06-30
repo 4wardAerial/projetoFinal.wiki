@@ -3,18 +3,7 @@
 Os mapas usados no jogo são feitos em arquivos de texto (.txt). Esses são abertos por uma classe tratadora específica (`TratadorMapa`), que primeiro checa a viabilidade do mapa (não permite mapas maiores que certo tamanho, ou com símbolos não esperados ou que não seguem certas regras descritas mais a frente) e depois o transforma numa matriz de `String`, para que possa ser usada pelo resto do sistema.<br>
 
 ## Mapas prontos
-O jogo conta com 10 mapas pré-prontos que são usados em sequência, feitos artesanalmente para garantir uma curva de dificuldade justa. Eles podem ser vistos a seguir:<br>
-- Mapa 0: o original do jogo Pac-Man
-
-- Mapa 1: 
-
-- Mapa 2: 
-
-- Mapa 3: 
-
-- Mapa 4: 
-
-[...] 
+O jogo conta com 5 mapas pré-prontos que são usados em sequência, feitos artesanalmente para garantir uma curva de dificuldade justa.
 
 ## Mapas customizados
 Caso o usuário queira customizar sua experiência Pac-Man, é possível criar mapas personalizados ou alterar os já existentes a partir de arquivos de texto. No entanto, esses devem seguir algumas regras, pois, caso contrário, o sistema tratará o mapa como corrompido lançando uma excecção personalizada (`ArquivoCorrompidoException`) e usará o mapa genérico (Mapa 0) no lugar.<br>
