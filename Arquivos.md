@@ -3,7 +3,17 @@
 Os mapas usados no jogo são feitos em arquivos de texto (.txt). Esses são abertos por uma classe tratadora específica (`TratadorMapa`), que primeiro checa a viabilidade do mapa (não permite mapas maiores que certo tamanho, ou com símbolos não esperados ou que não seguem certas regras descritas mais a frente) e depois o transforma numa matriz de `String`, para que possa ser usada pelo resto do sistema.<br>
 
 ## Mapas prontos
-O jogo conta com 5 mapas pré-prontos que são usados em sequência, feitos artesanalmente para garantir uma curva de dificuldade justa.
+O jogo conta com 5 mapas pré-prontos que são usados em sequência, feitos artesanalmente para garantir uma curva de dificuldade justa. Os mapas podem ser vistos a seguir:
+- Mapa 0:<br>
+<img src="https://github.com/lucasUnicamp/projetoFinal/blob/main/src/misc/mapa0.png" width="640" height="362"><br>
+- Mapa 1:<br>
+<img src="https://github.com/lucasUnicamp/projetoFinal/blob/main/src/misc/mapa1.png" width="640" height="362"><br>
+- Mapa 2:<br>
+<img src="https://github.com/lucasUnicamp/projetoFinal/blob/main/src/misc/mapa2.png" width="640" height="362"><br>
+- Mapa 3:<br>
+<img src="https://github.com/lucasUnicamp/projetoFinal/blob/main/src/misc/mapa3.png" width="640" height="362"><br>
+- Mapa 4:<br>
+<img src="https://github.com/lucasUnicamp/projetoFinal/blob/main/src/misc/mapa4.png" width="640" height="362"><br>
 
 ## Mapas customizados
 Caso o usuário queira customizar sua experiência Pac-Man, é possível criar mapas personalizados ou alterar os já existentes a partir de arquivos de texto. No entanto, esses devem seguir algumas regras, pois, caso contrário, o sistema tratará o mapa como corrompido lançando uma excecção personalizada (`ArquivoCorrompidoException`) e usará o mapa genérico (Mapa 0) no lugar.<br>
