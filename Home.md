@@ -19,12 +19,10 @@ Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles 
 
 # O código
 
-## Entidade
-
 ## Pac-Man
+É a classe que o usuário controla. O input é lido por um listener a todo momento, para que a movimentação seja responsiva. Durante a movimentação uma animação de abre-fecha boca é feita alternando sprites, que também mudam no variar das direções. O Pac-Man permanece sempre na "grid" do labirinto por uma conversão que usa o tamanho do tile pré-definido (16 pixels) e a escala a ser usada, que varia dependendo do monitor.<br>
 
-
-## Fantasma
+## Fantasmas
 É uma classe abstrata que herda de `Entidade`, usada para instanciar tipos específicos de fantasmas no jogo ao variar a maneira em que se movem. Contém um algoritmo de busca para formar caminhos, métodos abstratos que são usados enquanto os fantasmas se movem e a implementação de um mecanismo de fuga.<br>
 - **Vermelho:** Seu algoritmo pega a posição do Pac-Man e define o menor trajeto até o mesmo, atualizando-o, no máximo, a cada 5 avanços de posições. A frequência dessas atualizações aumentam quando mais próximo do Pac-Man 
 - **Rosa:** Responsável por “cercar” o Pac-Man durante a perseguição. Seu mecanismo de movimento seleciona uma posicao aleatória nas proximidades do alvo, mas a uma distancia pré-definida que varia com o mapa. Caso não seja possível encontrar esta posição, ele busca pelo próprio Pac-Man.    
@@ -33,3 +31,5 @@ Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles 
 Após selecionar um destino, todos os fantasmas executam o mesmo algoritmo de encontrar um caminho até esta posição, que se assemelha ao A*: é dada uma estimativa minima de distância (neste caso, caso não houvesse obstáculos) que prioriza as posicoes em que mais se aproximam a um destino pré-determinado.<br>
 
 Esse mesmo algoritmo A* foi reutilizado para "fugir" do Pac-Man, simplesmente negativando o retorno da função de Heuristica (neste caso, a estimativa de distância). Essa passa a definir o maior caminho possível, simulando uma fuga.<br>
+
+## PainelJogo
