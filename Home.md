@@ -31,5 +31,3 @@ Fantasmas não podem atravessar túneis, então use-os para despistá-los. Eles 
 Após selecionar um destino, todos os fantasmas executam o mesmo algoritmo de encontrar um caminho até esta posição, que se assemelha ao A*: é dada uma estimativa minima de distância (neste caso, caso não houvesse obstáculos) que prioriza as posicoes em que mais se aproximam a um destino pré-determinado.<br>
 
 Esse mesmo algoritmo A* foi reutilizado para "fugir" do Pac-Man, simplesmente negativando o retorno da função de Heuristica (neste caso, a estimativa de distância). Essa passa a definir o maior caminho possível, simulando uma fuga.<br>
-
-## PainelJogo
